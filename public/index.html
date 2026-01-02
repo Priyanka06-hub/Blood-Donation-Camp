@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Donation</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="/images/logo.png" alt="Blood Donation Logo" class="logo-img animated">
+            </div>
+            <div class="nav-links">
+                <button class="nav-btn animated-btn" onclick="showForm('bloodRequestForm')">Looking for Blood</button>
+                <button class="nav-btn animated-btn" onclick="showForm('donateBloodForm')">Want to Donate Blood</button>
+                <button class="nav-btn animated-btn" onclick="showForm('loginForm')">Blood Bank Login</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="bloodRequestForm" class="form-section hidden-form">
+            <h2 class="form-title animated-title">Looking for Blood</h2>
+            <form action="/Looking-for-blood" method="POST" class="form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="blood_type">Blood Type:</label>
+                <select id="blood_type" name="blood_type" required>
+                    <option value="" disabled selected>Select Blood Type</option>
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                    <option value="O+">O+</option>
+                    <option value="O-">O-</option>
+                </select>
+
+                <label for="contact_info">Contact Info:</label>
+                <input type="text" id="contact_info" name="contact_info" placeholder="Enter your contact info" required>
+
+                <button type="submit" class="submit-btn">Submit Request</button>
+            </form>
+        </section>
+
+        <section id="donateBloodForm" class="form-section hidden-form">
+            <h2 class="form-title animated-title">Want to Donate Blood</h2>
+            <form action="/want-to-donate-blood" method="POST" class="form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="blood_type">Blood Type:</label>
+                <select id="blood_type" name="blood_type" required>
+                    <option value="" disabled selected>Select Blood Type</option>
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                    <option value="O+">O+</option>
+                    <option value="O-">O-</option>
+                </select>
+
+                <label for="contact_info">Contact Info:</label>
+                <input type="text" id="contact_info" name="contact_info" placeholder="Enter your contact info" required>
+
+                <button type="submit" class="submit-btn">Submit Donation</button>
+            </form>
+        </section>
+
+        <section id="loginForm" class="form-section hidden-form">
+            <h2 class="form-title animated-title">Blood Bank Login</h2>
+            <form action="/login" method="POST" class="form">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
+        </section>
+
+        <section class="image-section">
+            <img src="/images/dummy.png" alt="Blood Donation" class="bottom-img">
+        </section>
+        <section class="image-section">
+            <img src="/images/dummy2.png" alt="Blood Donation" class="bottom-img">
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Blood Donation Camp. Contact us at <a href="mailto:mansinanvani@gmail.com">mansinanvani@gmail.com</a> and <a href="mailto:priyankawarthe@gmail.com">priyankawarthe@gmail.com</a>.</p>
+    </footer>
+
+    <script src="/js/scripts.js"></script>
+</body>
+</html>
